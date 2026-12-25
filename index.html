@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#171318">
+  <meta name="description" content="A little apology, written with love.">
+  <meta property="og:title" content="For You, With Love">
+  <meta property="og:description" content="A little apology, a keepsake book, and Merry Christmas wishes for you, palangga ko.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="her%20img%20%26%20vids/IMG20261223185439.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="For You, With Love">
+  <meta name="twitter:description" content="A little apology, a keepsake book, and Merry Christmas wishes for you, palangga ko.">
+  <meta name="twitter:image" content="her%20img%20%26%20vids/IMG20261223185439.jpg">
+  <title>For You, With Love</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23ff4d8d' d='M32 56S8 41 8 22a13 13 0 0 1 24-6.9A13 13 0 0 1 56 22c0 19-24 34-24 34Z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Optional Private Passcode Veil (set PASSCODE in script.js to activate) -->
+  <div class="passcode-gate" id="passcode-gate" hidden role="dialog" aria-modal="true" aria-labelledby="passcode-title">
+    <form class="passcode-card" id="passcode-form">
+      <span class="passcode-icon" aria-hidden="true">🔒</span>
+      <p class="eyebrow">Just for you</p>
+      <h2 id="passcode-title">Enter our secret code</h2>
+      <p class="passcode-hint" id="passcode-hint">A little date only we know.</p>
+      <input class="passcode-input" id="passcode-input" type="password" inputmode="numeric" autocomplete="off" placeholder="••••" aria-label="Secret passcode">
+      <button class="passcode-btn" type="submit">Unlock gift →</button>
+      <p class="passcode-error" id="passcode-error" role="alert" hidden>Not quite, baby. Try again.</p>
+    </form>
+  </div>
+
+  <!-- Subtle Floating Section Jump Rail (Desktop) -->
+  <nav class="section-rail" id="section-rail" aria-label="Jump to section">
+    <a class="rail-dot" href="#intro" data-label="Intro" aria-label="Intro"></a>
+    <a class="rail-dot" href="#sorry" data-label="Sorry" aria-label="Why I'm Sorry"></a>
+    <a class="rail-dot" href="#promises" data-label="Our Dates" aria-label="If We Went On Dates"></a>
+    <a class="rail-dot" href="#why-i-love-you" data-label="Love You" aria-label="Why I Love You"></a>
+    <a class="rail-dot" href="#video" data-label="Video" aria-label="Just Look At You"></a>
+    <a class="rail-dot" href="#memories" data-label="Book" aria-label="Pages About You"></a>
+    <a class="rail-dot" href="#garden" data-label="Bouquet" aria-label="A Bouquet For You"></a>
+    <a class="rail-dot" href="#open-when" data-label="Open When" aria-label="Open When Envelopes"></a>
+    <a class="rail-dot" href="#christmas" data-label="Christmas" aria-label="Merry Christmas"></a>
+    <a class="rail-dot" href="#long-letter" data-label="Letter" aria-label="From My Whole Heart"></a>
+    <a class="rail-dot" href="#closing" data-label="Closing" aria-label="Closing"></a>
+  </nav>
+
+  <main>
+    <section class="opening" id="opening" aria-label="Opening">
+      <div class="sparkle-field" aria-hidden="true"></div>
+      <div class="opening-glow" aria-hidden="true"></div>
+
+      <button class="gift-button" id="open-gift" type="button" aria-label="Open the gift and continue">
+        <span class="gift" aria-hidden="true">
+          <span class="gift-lid">
+            <span class="gift-ribbon gift-ribbon-horizontal"></span>
+            <span class="gift-ribbon gift-ribbon-lid-vertical"></span>
+            <span class="gift-bow gift-bow-left"></span>
+            <span class="gift-bow gift-bow-right"></span>
+            <span class="gift-bow-knot"></span>
+          </span>
+          <span class="gift-light"></span>
+          <span class="gift-box">
+            <span class="gift-ribbon gift-ribbon-vertical"></span>
+          </span>
+        </span>
+        <span class="open-prompt"><span class="cursor" aria-hidden="true"></span>Open the box</span>
+      </button>
+      <span class="opening-note">I made something for you</span>
+      <div class="burst-layer" id="burst-layer" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro fade-section" id="intro">
+      <div class="ambient-orbs" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+      </div>
+      <div class="heart-field" aria-hidden="true"></div>
+      <div class="intro-content">
+        <p class="eyebrow">A letter from my heart</p>
+        <h1>Palangga ko</h1>
+        <p class="intro-copy">This isn't just words. This is me, being fully vulnerable.</p>
+        <p class="intro-days" id="intro-days" hidden></p>
+        <div class="intro-divider" aria-hidden="true"><span></span>♥<span></span></div>
+        <a class="scroll-cue" href="#sorry">
+          <span>Scroll to discover</span>
+          <span class="down-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sorry section-shell fade-section" id="sorry">
+      <div class="section-heading">
+        <p class="eyebrow">I want you to know</p>
+        <h2>Why I'm Sorry</h2>
+        <p>I've been thinking about the ways I let you down.</p>
+      </div>
+      <div class="apology-grid">
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">😤</span>
+            <span class="card-number" aria-hidden="true">01</span>
+          </div>
+          <h3>Sometimes I Get Grumpy</h3>
+          <p>I let my bad moods or stress spill over onto you when you didn't do anything wrong. You always deserved my patience, not my attitude.</p>
+        </article>
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">🫧</span>
+            <span class="card-number" aria-hidden="true">02</span>
+          </div>
+          <h3>I Was Careless</h3>
+          <p>I didn't always pay attention to the little things that mean so much to you. I'm sorry for brushing past things that actually mattered.</p>
+        </article>
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">🕰️</span>
+            <span class="card-number" aria-hidden="true">03</span>
+          </div>
+          <h3>I Wasn't Fully Present</h3>
+          <p>You needed me there, really listening instead of being distracted or quiet. I'm sorry for making you feel like you were talking to a wall.</p>
+        </article>
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">💭</span>
+            <span class="card-number" aria-hidden="true">04</span>
+          </div>
+          <h3>I Made You Doubt</h3>
+          <p>My tone and actions should have made you feel safe and sure about how much I care. Instead, I gave you reasons to overthink, and I hate that.</p>
+        </article>
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">💔</span>
+            <span class="card-number" aria-hidden="true">05</span>
+          </div>
+          <h3>I Hurt Your Feelings</h3>
+          <p>Even when I didn't mean to, I know my words and moods still stung. Your feelings always matter, baby, and I'm sorry I caused you pain.</p>
+        </article>
+        <article class="apology-card">
+          <div class="card-top">
+            <span class="card-emoji" aria-hidden="true">🌷</span>
+            <span class="card-number" aria-hidden="true">06</span>
+          </div>
+          <h3>I Took Your Patience For Granted</h3>
+          <p>You kept forgiving me and understanding me even when I was hard to deal with. I never want to abuse that kindness again, langga.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="promises-section section-shell fade-section" id="promises" aria-label="Things we would do if we dated">
+      <div class="section-heading">
+        <p class="eyebrow">Picture this with me</p>
+        <h2>Things We'd Do On Our Dates</h2>
+        <p>Just a little list of moments I genuinely want to share with you, baby.</p>
+      </div>
+      <div class="promises-grid">
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">🍜</span>
+          <div>
+            <h3>Random food trips &amp; street food</h3>
+            <p>Trying every place you crave, sharing one order just to taste both, and laughing while eating way too late at night.</p>
+          </div>
+        </article>
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">☕</span>
+          <div>
+            <h3>Slow café dates</h3>
+            <p>Sitting by the window with iced coffee, talking about literally everything and nothing, no rush to go home.</p>
+          </div>
+        </article>
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">🌅</span>
+          <div>
+            <h3>Sunset walks &amp; quiet drives</h3>
+            <p>Playing our favorite songs (definitely Tahan), watching the sky turn pink, and just holding your hand while walking slowly.</p>
+          </div>
+        </article>
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">🎬</span>
+          <div>
+            <h3>Cozy movie nights</h3>
+            <p>Blankets, your favorite snacks, letting you pick the movie even if I already know I'm just going to watch you smile.</p>
+          </div>
+        </article>
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">📸</span>
+          <div>
+            <h3>Taking way too many photos</h3>
+            <p>Silly mirror shots, blurry candid clips, photobooth strips, and filling up a whole new album just for us.</p>
+          </div>
+        </article>
+        <article class="promise-item">
+          <span class="promise-check" aria-hidden="true">🛒</span>
+          <div>
+            <h3>Simple errand dates</h3>
+            <p>Grocery runs, picking out snacks, looking at cute stuff together, and turning the most boring errands into my favorite part of the week.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="love-section section-shell fade-section" id="why-i-love-you" aria-label="Why I love you">
+      <div class="section-heading">
+        <p class="eyebrow">Never just the apologies</p>
+        <h2>Why I Love You</h2>
+        <p>Because you deserve to hear this twice as loudly as every sorry.</p>
+      </div>
+      <div class="love-grid">
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">🤍</span>
+          <h3>Your genuinely soft heart</h3>
+          <p>Even when days are tiring or unfair, you still choose to be kind. You care deeply about the people around you without asking for anything back, langga.</p>
+        </article>
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">😊</span>
+          <h3>The way your face tells the truth</h3>
+          <p>You can't fake a single feeling. When you're happy, annoyed, sleepy, or trying not to laugh, it shows right in your eyes, and I honestly love how real you are.</p>
+        </article>
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">☀️</span>
+          <h3>How calm life feels near you</h3>
+          <p>Just talking to you or knowing you're there makes a heavy day lighter. You don't have to do anything big; your presence alone already feels like home, baby.</p>
+        </article>
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">✨</span>
+          <h3>Your quiet strength</h3>
+          <p>You carry so much without complaining and keep showing up anyway. You fix things, handle your own stuff, and keep going even when nobody claps for you.</p>
+        </article>
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">😂</span>
+          <h3>You're effortlessly funny</h3>
+          <p>Half the time you're just saying whatever popped into your head, completely serious, and you still make me laugh harder than anyone else can.</p>
+        </article>
+        <article class="love-card">
+          <span class="love-icon" aria-hidden="true">🌸</span>
+          <h3>All the sides of you</h3>
+          <p>The sweet side, the clingy side, the stubborn side, even the days when you overthink or go quiet. I don't just love your highlights, palangga ko. I love the whole you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section section-shell fade-section" id="video">
+      <div class="section-heading">
+        <p class="eyebrow">My favorite view</p>
+        <h2>Just Look At You</h2>
+      </div>
+      <div class="video-frame">
+        <span class="washi-tape hero-tape" aria-hidden="true"></span>
+        <div class="video-wrap" id="video-wrap">
+          <video
+            class="her-video"
+            src="her%20img%20%26%20vids/Messenger_creation_445DD671-D454-48B8-AF92-DC6461D268B0.mp4"
+            controls
+            playsinline
+            muted
+            loop
+            autoplay
+            preload="metadata"
+            aria-label="A video for you"
+          ></video>
+          <div class="video-fallback" id="video-fallback" hidden>
+            <span class="fallback-heart" aria-hidden="true">♡</span>
+            <p class="fallback-title">A frame saved just for you</p>
+            <p class="fallback-copy">Every time I look at you, I'm reminded why my heart chose you.</p>
+            <p class="fallback-hint">Add a video inside <code>her img &amp; vids/</code> to display it here.</p>
+          </div>
+          <button class="unmute-button" id="unmute-button" type="button" aria-pressed="false" aria-label="Unmute video">
+            <span class="sound-icon" aria-hidden="true">🔇</span>
+            <span class="sound-label">Tap to unmute</span>
+          </button>
+        </div>
+        <div class="video-meta">
+          <p class="video-caption">the person I keep choosing</p>
+          <span class="video-stamp" aria-hidden="true">♡ fav reel</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories-section section-shell fade-section" id="memories" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">A book made just for you</p>
+        <h2>Pages About You</h2>
+        <p>Flip through it slowly. Every page is a piece of you and why you're so deeply loved.</p>
+      </div>
+
+      <div class="memories-mode-bar">
+        <button class="mode-pill is-active" id="mode-book" type="button" aria-pressed="true">
+          <span aria-hidden="true">📖</span>
+          <span>Flip book</span>
+        </button>
+        <button class="mode-pill" id="mode-grid" type="button" aria-pressed="false">
+          <span aria-hidden="true">🗂</span>
+          <span>All pages grid</span>
+        </button>
+      </div>
+
+      <!-- Interactive Fixed-Size Keepsake Book (Never Expands) -->
+      <div class="book-stage" id="book-stage">
+        <div class="book-shell is-closed" id="book-shell" tabindex="0" aria-label="Interactive keepsake photo book. Use left and right arrow keys to flip pages.">
+          <span class="book-ribbon" aria-hidden="true"></span>
+
+          <!-- Single-Page Open Book Body (same exact size as cover!) -->
+          <div class="book-open" id="book-open">
+            <div class="book-page-stack" id="book-spread">
+              <div class="book-single-page" id="book-single-page">
+                <div class="book-spine-edge" aria-hidden="true"></div>
+                <span class="page-flourish page-flourish-tr" aria-hidden="true">✿</span>
+                <div class="page-content" id="book-left-content"></div>
+                <div class="page-letter-slot" id="book-right-content"></div>
+                <div class="page-footer-bar">
+                  <span class="page-footer-left" id="book-left-meta"></span>
+                  <span class="page-footer-right" id="book-right-meta"></span>
+                </div>
+                <button class="page-curl page-curl-left" id="curl-prev" type="button" aria-label="Flip to previous page" title="Previous page"></button>
+                <button class="page-curl page-curl-right" id="curl-next" type="button" aria-label="Flip to next page" title="Next page"></button>
+              </div>
+              <div class="flip-sheet" id="flip-sheet" aria-hidden="true">
+                <div class="flip-face flip-face-front" id="flip-front"></div>
+                <div class="flip-face flip-face-back" id="flip-back"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hinged Front Hardcover (flips open smoothly without resizing the book) -->
+          <div class="book-cover" id="book-cover">
+            <div class="book-cover-inner">
+              <p class="cover-eyebrow">December 25 · Keepsake Edition</p>
+              <span class="cover-ornament" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</span>
+              <h3 class="cover-title">The Little Book<br>of You</h3>
+              <p class="cover-sub">36 pages of pictures, clips, and honest words about your soul, your heart, and how much you're loved.</p>
+              <button class="open-book-button" id="open-book-btn" type="button">
+                <span>Open the book</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <button class="resume-book-btn" id="resume-book-btn" type="button" hidden></button>
+              <p class="cover-note">For Palangga ko · Merry Christmas</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-controls" id="book-controls" hidden>
+          <button class="book-nav-btn" id="book-prev" type="button" aria-label="Previous page">
+            <span aria-hidden="true">‹</span>
+            <span>Prev page</span>
+          </button>
+
+          <div class="book-pager">
+            <span class="book-page-label" id="book-page-label" aria-live="polite">Page 1 of 36</span>
+            <input class="book-slider" id="book-slider" type="range" min="0" max="35" value="0" aria-label="Jump to page">
+          </div>
+
+          <button class="book-nav-btn" id="book-next" type="button" aria-label="Next page">
+            <span>Next page</span>
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+
+        <div class="book-quick-actions" id="book-quick-actions" hidden>
+          <button class="book-link-btn" id="book-cover-btn" type="button">↺ Back to cover</button>
+          <button class="book-link-btn" id="book-bookmark-btn" type="button" aria-pressed="false">🔖 Bookmark page</button>
+          <button class="book-link-btn" id="book-sound-btn" type="button" aria-pressed="true">🔊 Paper sound on</button>
+          <span class="book-hint-text">Click a folded page corner, swipe, or use ← → keys</span>
+        </div>
+
+        <div class="book-end-cta" id="book-end-cta" hidden>
+          <a class="book-to-letter" href="#long-letter">Read my letter for you →</a>
+        </div>
+      </div>
+
+      <!-- Optional All-Pages Scrapbook Grid -->
+      <div class="grid-view-wrap" id="grid-view-wrap" hidden>
+        <div class="memories-toolbar">
+          <div class="memories-filters" role="tablist" aria-label="Filter moments">
+            <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="image">Photos</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="video">Videos</button>
+          </div>
+          <button class="layout-toggle" id="layout-toggle" type="button" aria-pressed="true" title="Switch between scrapbook and clean grid">
+            <span aria-hidden="true">✦</span>
+            <span class="layout-toggle-label">Scrapbook</span>
+          </button>
+        </div>
+        <div class="memories-grid is-scrapbook" id="memories-grid"></div>
+        <div class="memories-actions" id="memories-actions" hidden>
+          <button class="show-more-button" id="show-more-memories" type="button">Show all moments</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="garden section-shell fade-section" id="garden" aria-label="A bouquet of tulips, lilacs, and lilies">
+      <div class="section-heading">
+        <p class="eyebrow">Tulips, lilacs &amp; lilies</p>
+        <h2>A Bouquet Just For You</h2>
+        <p class="garden-hint">Tap or hover each flower in your bouquet to read its note.</p>
+      </div>
+
+      <div class="bouquet-stage" role="group" aria-label="Interactive bouquet with four flowers">
+        <!-- Soft back wrapping paper & greenery -->
+        <svg class="bouquet-back-wrap" viewBox="0 0 360 320" aria-hidden="true">
+          <defs>
+            <linearGradient id="paper-back" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f7e6ec"/>
+              <stop offset="55%" stop-color="#edd5de"/>
+              <stop offset="100%" stop-color="#e3c4d1"/>
+            </linearGradient>
+          </defs>
+          <!-- Flared pastel paper back sheets -->
+          <path d="M58 148 Q112 72 180 76 Q248 72 302 148 L224 294 Q180 306 136 294 Z" fill="url(#paper-back)"/>
+          <path d="M88 128 Q132 60 180 66 Q228 60 272 128 L216 286 L144 286 Z" fill="#fff7fa" opacity="0.72"/>
+          <!-- Eucalyptus leaves peeking out -->
+          <g fill="#7fa886" opacity="0.9">
+            <ellipse cx="92" cy="144" rx="18" ry="9" transform="rotate(-38 92 144)"/>
+            <ellipse cx="78" cy="168" rx="15" ry="8" transform="rotate(-55 78 168)"/>
+            <ellipse cx="268" cy="144" rx="18" ry="9" transform="rotate(38 268 144)"/>
+            <ellipse cx="282" cy="168" rx="15" ry="8" transform="rotate(55 282 168)"/>
+            <ellipse cx="140" cy="108" rx="16" ry="8" transform="rotate(-68 140 108)"/>
+            <ellipse cx="220" cy="108" rx="16" ry="8" transform="rotate(68 220 108)"/>
+          </g>
+          <g fill="#9cc2a0" opacity="0.85">
+            <ellipse cx="110" cy="126" rx="14" ry="7" transform="rotate(-24 110 126)"/>
+            <ellipse cx="250" cy="126" rx="14" ry="7" transform="rotate(24 250 126)"/>
+            <ellipse cx="180" cy="96" rx="13" ry="7" transform="rotate(-90 180 96)"/>
+          </g>
+          <!-- Baby's breath filler dots -->
+          <g fill="#fffdf9" opacity="0.95">
+            <circle cx="104" cy="138" r="3.6"/><circle cx="114" cy="130" r="3"/><circle cx="96" cy="154" r="3.2"/>
+            <circle cx="256" cy="138" r="3.6"/><circle cx="246" cy="130" r="3"/><circle cx="264" cy="154" r="3.2"/>
+            <circle cx="152" cy="102" r="3"/><circle cx="208" cy="102" r="3"/><circle cx="180" cy="112" r="3.4"/>
+          </g>
+          <!-- Clustered stems tucking inside wrap -->
+          <g stroke="#4f7d58" stroke-width="5" stroke-linecap="round" fill="none">
+            <path d="M112 135 Q138 205 174 282"/>
+            <path d="M156 105 Q166 190 178 282"/>
+            <path d="M206 108 Q194 192 182 282"/>
+            <path d="M248 135 Q222 205 186 282"/>
+          </g>
+        </svg>
+
+        <!-- 4 Interactive Blooms (Pink Tulip, Lilac, Lily, Peach Tulip) -->
+        <button class="rose-item bloom-tulip-left" type="button" aria-expanded="false" aria-describedby="rose-note-1">
+          <span class="rose-tooltip" id="rose-note-1" role="tooltip">Pink Tulip — You make ordinary days feel special, baby.</span>
+          <span class="rose-glow" aria-hidden="true"></span>
+          <svg class="bloom-svg" viewBox="0 0 80 96" aria-hidden="true">
+            <defs>
+              <linearGradient id="tulip-pink" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffb2cf"/>
+                <stop offset="100%" stop-color="#e84982"/>
+              </linearGradient>
+              <linearGradient id="tulip-pink-side" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ff8cb8"/>
+                <stop offset="100%" stop-color="#d4356e"/>
+              </linearGradient>
+            </defs>
+            <path d="M40 88 C39 74 39 66 40 58" stroke="#4f7d58" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M20 42 C18 22 28 12 36 16 C39 24 38 42 36 58 C26 58 20 52 20 42 Z" fill="url(#tulip-pink-side)"/>
+            <path d="M60 42 C62 22 52 12 44 16 C41 24 42 42 44 58 C54 58 60 52 60 42 Z" fill="url(#tulip-pink-side)"/>
+            <path d="M26 44 C26 22 33 10 40 8 C47 10 54 22 54 44 C54 56 48 61 40 61 C32 61 26 56 26 44 Z" fill="url(#tulip-pink)"/>
+            <path d="M35 16 Q40 28 38 56" stroke="#ffd8e7" stroke-width="1.5" opacity="0.55" fill="none" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <button class="rose-item bloom-lilac" type="button" aria-expanded="false" aria-describedby="rose-note-2">
+          <span class="rose-tooltip" id="rose-note-2" role="tooltip">Lilac — I am so grateful for your patience with me.</span>
+          <span class="rose-glow" aria-hidden="true"></span>
+          <svg class="bloom-svg" viewBox="0 0 84 102" aria-hidden="true">
+            <path d="M42 96 L42 64" stroke="#4f7d58" stroke-width="5" stroke-linecap="round"/>
+            <g>
+              <circle cx="42" cy="18" r="8" fill="#c7a3f5"/>
+              <circle cx="31" cy="28" r="9" fill="#b488ee"/>
+              <circle cx="53" cy="28" r="9" fill="#d3b8fa"/>
+              <circle cx="42" cy="34" r="9.5" fill="#c298f5"/>
+              <circle cx="24" cy="43" r="9" fill="#ab7ee8"/>
+              <circle cx="60" cy="43" r="9" fill="#c9a8f7"/>
+              <circle cx="36" cy="49" r="9.5" fill="#d9c2fc"/>
+              <circle cx="50" cy="50" r="9" fill="#b78cef"/>
+              <circle cx="30" cy="60" r="8.5" fill="#c6a2f6"/>
+              <circle cx="54" cy="61" r="8" fill="#a97de6"/>
+              <circle cx="42" cy="64" r="9" fill="#d6bdfb"/>
+            </g>
+            <g fill="#f8f2ff">
+              <circle cx="42" cy="18" r="2.2"/><circle cx="31" cy="28" r="2.2"/><circle cx="53" cy="28" r="2.2"/>
+              <circle cx="42" cy="34" r="2.4"/><circle cx="24" cy="43" r="2.2"/><circle cx="60" cy="43" r="2.2"/>
+              <circle cx="36" cy="49" r="2.2"/><circle cx="50" cy="50" r="2.2"/><circle cx="30" cy="60" r="2"/>
+              <circle cx="54" cy="61" r="2"/><circle cx="42" cy="64" r="2.2"/>
+            </g>
+          </svg>
+        </button>
+
+        <button class="rose-item bloom-lily" type="button" aria-expanded="false" aria-describedby="rose-note-3">
+          <span class="rose-tooltip" id="rose-note-3" role="tooltip">Lily — You deserve a love that listens and feels gentle.</span>
+          <span class="rose-glow" aria-hidden="true"></span>
+          <svg class="bloom-svg" viewBox="0 0 94 96" aria-hidden="true">
+            <defs>
+              <linearGradient id="lily-petal" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffdf9"/>
+                <stop offset="72%" stop-color="#ffeef4"/>
+                <stop offset="100%" stop-color="#f7b7cf"/>
+              </linearGradient>
+            </defs>
+            <path d="M47 92 L47 54" stroke="#4f7d58" stroke-width="5" stroke-linecap="round"/>
+            <g fill="url(#lily-petal)" stroke="#f0c8d8" stroke-width="0.8">
+              <path d="M47 46 C36 22 40 6 47 6 C54 6 58 22 47 46 Z"/>
+              <path d="M47 46 C26 26 8 24 8 34 C8 44 26 50 47 46 Z"/>
+              <path d="M47 46 C68 26 86 24 86 34 C86 44 68 50 47 46 Z"/>
+              <path d="M47 46 C24 52 14 70 22 76 C30 82 44 66 47 46 Z"/>
+              <path d="M47 46 C70 52 80 70 72 76 C64 82 50 66 47 46 Z"/>
+            </g>
+            <!-- Soft pink blush stamens -->
+            <g stroke="#d49354" stroke-width="1.3" stroke-linecap="round">
+              <line x1="47" y1="45" x2="39" y2="33"/>
+              <line x1="47" y1="45" x2="47" y2="30"/>
+              <line x1="47" y1="45" x2="55" y2="33"/>
+            </g>
+            <g fill="#c9722f">
+              <circle cx="39" cy="32" r="2.2"/>
+              <circle cx="47" cy="29" r="2.2"/>
+              <circle cx="55" cy="32" r="2.2"/>
+            </g>
+            <circle cx="47" cy="46" r="4" fill="#d9e8a8"/>
+          </svg>
+        </button>
+
+        <button class="rose-item bloom-tulip-right" type="button" aria-expanded="false" aria-describedby="rose-note-4">
+          <span class="rose-tooltip" id="rose-note-4" role="tooltip">Tulip — I will keep choosing you, langga.</span>
+          <span class="rose-glow" aria-hidden="true"></span>
+          <svg class="bloom-svg" viewBox="0 0 80 96" aria-hidden="true">
+            <defs>
+              <linearGradient id="tulip-peach" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffd5bd"/>
+                <stop offset="100%" stop-color="#f27a96"/>
+              </linearGradient>
+              <linearGradient id="tulip-peach-side" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffbfa3"/>
+                <stop offset="100%" stop-color="#e36484"/>
+              </linearGradient>
+            </defs>
+            <path d="M40 88 C41 74 41 66 40 58" stroke="#4f7d58" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M20 42 C18 22 28 12 36 16 C39 24 38 42 36 58 C26 58 20 52 20 42 Z" fill="url(#tulip-peach-side)"/>
+            <path d="M60 42 C62 22 52 12 44 16 C41 24 42 42 44 58 C54 58 60 52 60 42 Z" fill="url(#tulip-peach-side)"/>
+            <path d="M26 44 C26 22 33 10 40 8 C47 10 54 22 54 44 C54 56 48 61 40 61 C32 61 26 56 26 44 Z" fill="url(#tulip-peach)"/>
+            <path d="M45 16 Q40 28 42 56" stroke="#fff0e6" stroke-width="1.5" opacity="0.6" fill="none" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <!-- Front folded bouquet paper wrap + satin ribbon bow -->
+        <svg class="bouquet-front-wrap" viewBox="0 0 360 320" aria-hidden="true">
+          <defs>
+            <linearGradient id="wrap-left" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff8f2"/>
+              <stop offset="100%" stop-color="#eed5cb"/>
+            </linearGradient>
+            <linearGradient id="wrap-right" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fff4f7"/>
+              <stop offset="100%" stop-color="#e9c8d5"/>
+            </linearGradient>
+            <linearGradient id="ribbon-pink" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ff85b2"/>
+              <stop offset="100%" stop-color="#d63d76"/>
+            </linearGradient>
+          </defs>
+          <!-- Overlapping kraft/blush paper folds -->
+          <path d="M78 168 Q138 192 180 232 L214 294 Q180 310 144 294 Z" fill="url(#wrap-left)" stroke="#e4c6ba" stroke-width="1"/>
+          <path d="M282 168 Q222 192 178 232 L148 294 Q180 310 218 294 Z" fill="url(#wrap-right)" stroke="#e0bcca" stroke-width="1"/>
+          <path d="M126 196 L180 248 L234 196 L208 292 Q180 304 152 292 Z" fill="#fffaf7" opacity="0.55"/>
+          <!-- Ribbon waist band -->
+          <rect x="148" y="238" width="64" height="14" rx="7" fill="url(#ribbon-pink)"/>
+          <!-- Hanging ribbon tails -->
+          <path d="M174 250 Q158 278 148 298 L160 293 L166 302 Q174 276 180 252 Z" fill="#e64b84"/>
+          <path d="M186 250 Q202 278 212 298 L200 293 L194 302 Q186 276 180 252 Z" fill="#d93b74"/>
+          <!-- Ribbon bow loops -->
+          <path d="M178 245 C154 220 132 232 140 248 C146 258 166 254 178 247 Z" fill="#ff73a7"/>
+          <path d="M182 245 C206 220 228 232 220 248 C214 258 194 254 182 247 Z" fill="#ff73a7"/>
+          <circle cx="180" cy="245" r="8" fill="#d93872"/>
+        </svg>
+      </div>
+
+      <p class="garden-progress" id="garden-progress" aria-live="polite">0 of 4 notes read</p>
+      <p class="garden-quote">“Tulips, lilacs, and lilies—soft, bright, and tied together just like you.”</p>
+    </section>
+
+    <section class="open-when-section section-shell fade-section" id="open-when" aria-label="Open when envelopes">
+      <div class="section-heading">
+        <p class="eyebrow">For the days ahead</p>
+        <h2>Open When…</h2>
+        <p>Tap any envelope whenever you need a quick reminder.</p>
+      </div>
+      <div class="envelopes-grid">
+        <button class="envelope-card" type="button" aria-expanded="false"
+          data-open-title="Open when you miss me"
+          data-open-note="Hi baby. Kung namimiss mo ako right now, just remember I'm probably thinking of you too. Go drink water, listen to Tahan, and know na anytime you want to talk or just sit on a call quietly, I'm right here.">
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">♥</span>
+          <span class="envelope-label">when you<br>miss me</span>
+        </button>
+
+        <button class="envelope-card" type="button" aria-expanded="false"
+          data-open-title="Open when you're overthinking"
+          data-open-note="Langga, pause sa ha. Deep breath. Half the scary thoughts in your head right now aren't true. You're doing enough, you matter so much, and hindi mo kailangan i-solve lahat tonight. Pahuway sad gamay.">
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">✦</span>
+          <span class="envelope-label">when you're<br>overthinking</span>
+        </button>
+
+        <button class="envelope-card" type="button" aria-expanded="false"
+          data-open-title="Open when you had a rough day"
+          data-open-note="Sorry baby kung mabigat ang araw mo today. You don't have to pretend na okay ka lang. Eat something warm, take a shower, lie down, and drop everything heavy for tonight. Tomorrow can wait. Proud gyud ko nimo.">
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">✿</span>
+          <span class="envelope-label">when you had<br>a rough day</span>
+        </button>
+
+        <button class="envelope-card" type="button" aria-expanded="false"
+          data-open-title="Open when you forget how loved you are"
+          data-open-note="Palangga ko, basaha ni pag-ayo: you are deeply loved, genuinely appreciated, and way too precious to ever settle for feeling small. Thank you for existing and for being so real. Merry Christmas, baby.">
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">♡</span>
+          <span class="envelope-label">when you forget<br>you're loved</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="christmas-section section-shell fade-section" id="christmas" aria-label="Merry Christmas wishes">
+      <div class="snow-field" aria-hidden="true"></div>
+      <div class="christmas-card">
+        <span class="christmas-seal" aria-hidden="true">🎄</span>
+        <p class="eyebrow christmas-eyebrow">A holiday wish from me to you</p>
+        <h2>Merry Christmas, Palangga ko</h2>
+        <p class="christmas-lead">Even on the quiet days, I'm so grateful I get to wish you the warmest, gentlest Christmas.</p>
+        <div class="christmas-wishes">
+          <p>I hope today wraps you in peace, good food, soft laughter, and the kind of comfort that makes your heart feel light. May every dream you're quietly praying for find its way to you this coming year.</p>
+          <p>You deserve mornings that feel unhurried, people who show up with kindness, and a love that always makes you feel safe and cherished. Thank you for being such a warm, real soul in my life. I'm always rooting for your happiness, today and every season after.</p>
+        </div>
+        <p class="christmas-signoff">Merry Christmas &amp; the happiest holidays to you, baby. ✨</p>
+      </div>
+    </section>
+
+    <section class="letter-section section-shell fade-section" id="long-letter" aria-label="A long letter for you">
+      <div class="section-heading">
+        <p class="eyebrow">Read this slowly, langga</p>
+        <h2>From My Whole Heart</h2>
+      </div>
+
+      <div class="letter-papers">
+        <article class="long-letter-card">
+          <div class="long-letter-head">
+            <h3>Para Nimo, Palangga Ko</h3>
+          </div>
+          <div class="long-letter-body">
+            <p>Hi baby, kung nakaabot ka dinhi, salamat kaayo sa imong time ha. Honestly, I didn't make this just to look sweet or para lang matapos na ang issue. Ginawa ko ito kasi deserve mo talagang marinig nang totoo kung unsa ka ka-important sa akon, and how sorry I really am.</p>
+            <p>Una sa tanan, sorry gyud kaayo. I know there were moments nga nasakitan tika tungod sa akong mistakes, sa akong pagkulang, and times na hindi ako naging fully present para sa'yo. Hindi mo deserve na mag-overthink or mag-doubt kung sapat ka ba o kung gina-value ka talaga. That's all on me, and I'm not making excuses anymore. Kahibalo ko nga dili sapat ang sorry lang sa words. Kailangan ipakita gyud sa actions, sa consistency, ug sa pagpaminaw nimo.</p>
+            <p>What I really love about you isn't just how pretty you look in every photo and video here. Ang pinakamahal ko sa'yo is kung sino ka talaga pag wala nang nakatingin. I love how kind you stay even kapag pagod na pagod ka na. Ang imong effort sa mga tao na love mo, ang imong katawa nga makawala dayon og stress, at kung paano gumagaan ang araw ko just because nandiyan ka. Pati na yung pagiging makulit mo, pagka-stubborn mo minsan, or when you go quiet because you're overthinking. Mahal ko pa rin lahat yun kasi totoo ka lang talaga.</p>
+            <p>I see how much you handle silently. Dami mong ginagawa without complaining, and minsan ikaw na lang yung nagtutulak sa sarili mo to keep going kahit gusto mo na rin sana mag-rest. Please be gentle with yourself ha. Pahuway sad usahay. Hindi mo kailangan maging strong every single day. Pwede kang mapagod, pwede kang mag-vent, at pwede kang umiyak kung mabigat na. Hindi mo kailangan maging perfect para lang alagaan at mahalin nang tama.</p>
+            <p>Ngayong Pasko, wala akong ibang wish para sa'yo kundi peace of mind, good health, and genuine happiness. Sana masarap mga kain mo, calm lang ang mga mornings mo, and surrounded ka palagi ng mga taong marunong mag-value sa'yo. I really hope every quiet dream and prayer you've been holding in your heart finds its way to you this coming year. Deserve mo ng buhay na magaan at love na hindi ka kailangan pagurin.</p>
+            <p>No pressure gyud, langga. Hindi kita minamadali na sumagot or maging okay agad. Whatever space or time you need, I'll respect that. Pero sana wag mong kalimutan na mahal na mahal kita, super grateful ako na nakilala kita, and I will always wish the very best for you. Merry Christmas, palangga ko. Always rooting for you.</p>
+          </div>
+          <p class="long-letter-sign">Always here, baby. ♥</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing fade-section" id="closing">
+      <div class="ambient-orbs" aria-hidden="true">
+        <span class="orb orb-three"></span>
+        <span class="orb orb-four"></span>
+      </div>
+      <div class="closing-content">
+        <p class="eyebrow">Whatever you need, I'll listen</p>
+        <h2>Please Forgive Me,<br>If You Can.</h2>
+        <p class="closing-copy">I know an apology can't undo what happened. I can only be honest about my mistakes, listen to how you feel, and do the work to be better. You don't owe me an answer before you're ready.</p>
+        <p class="signature">Yours, still. Always.</p>
+        <div class="closing-actions">
+          <button class="reply-button" id="reply-button" type="button">
+            <span aria-hidden="true">💌</span>
+            <span>Reply whenever you're ready</span>
+          </button>
+          <button class="replay-button" id="replay-gift" type="button">
+            <span aria-hidden="true">↺</span>
+            <span>Open the box again</span>
+          </button>
+        </div>
+      </div>
+      <footer>Made with love, guilt, courage, and warmest Christmas wishes 🌹</footer>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Memory viewer">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close memory">✕</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous memory">‹</button>
+      <figure class="lightbox-figure">
+        <img class="lightbox-image" id="lightbox-image" alt="">
+        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+      </figure>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next memory">›</button>
+    </div>
+  </dialog>
+
+  <dialog class="envelope-dialog" id="envelope-dialog" aria-labelledby="envelope-dialog-title">
+    <div class="envelope-letter-card">
+      <button class="reply-close" id="envelope-close" type="button" aria-label="Close letter">✕</button>
+      <span class="envelope-dialog-seal" aria-hidden="true">💌</span>
+      <h3 id="envelope-dialog-title"></h3>
+      <p class="envelope-dialog-body" id="envelope-dialog-body"></p>
+      <p class="envelope-dialog-sign">always here, palangga ko. ♥</p>
+    </div>
+  </dialog>
+
+  <dialog class="reply-dialog" id="reply-dialog" aria-labelledby="reply-dialog-title">
+    <div class="reply-card">
+      <button class="reply-close" id="reply-close" type="button" aria-label="Close note">✕</button>
+      <p class="eyebrow">No rush, no pressure</p>
+      <h3 id="reply-dialog-title">Whenever you're ready</h3>
+      <p class="reply-copy">You don't have to answer right now. When you feel like talking, send me a message or copy this quick reply to let me know you read it:</p>
+      <div class="reply-quote" id="reply-quote">I read the little book you made me. Merry Christmas too.</div>
+      <div class="reply-actions">
+        <a class="reply-link-btn" id="reply-direct-link" target="_blank" rel="noopener noreferrer" hidden>Open chat →</a>
+        <button class="reply-copy-btn" id="reply-copy-btn" type="button">Copy note</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="yt-mini-player" id="yt-mini-player" hidden aria-label="Tahan by Carl Timbol player">
+    <div class="yt-mini-header">
+      <span class="yt-mini-title">♪ Tahan · Carl Timbol</span>
+      <div class="yt-mini-actions">
+        <button class="yt-source-btn" id="yt-source-toggle" type="button" title="Switch between YouTube and Spotify">Spotify</button>
+        <a class="yt-mini-open" id="yt-open-link" href="https://youtu.be/Llb-dJ9oSVw" target="_blank" rel="noopener noreferrer" title="Open song">↗</a>
+        <button class="yt-mini-close" id="yt-close-btn" type="button" aria-label="Hide music player">✕</button>
+      </div>
+    </div>
+    <div class="yt-frame-wrap" id="yt-player-host"></div>
+  </div>
+  <audio id="background-music" src="assets/song.mp3" preload="none" loop muted></audio>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Play Tahan by Carl Timbol" aria-pressed="false">
+    <span class="music-icon" aria-hidden="true">♪</span>
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="music-label" id="music-label">Tahan · Carl Timbol</span>
+  </button>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Scroll back to top" title="Back to top">↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
